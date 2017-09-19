@@ -1,1 +1,17 @@
 Welcome to the boxitory wiki!
+
+# Boxitory
+
+is repository for Vagrant's Virtual Machine boxes, which can manage box versions and provides *Vagrant* compatible http interface.
+
+## Build & run
+
+`./mvnw install && java -jar target/boxitory-{version}.jar`
+
+By default, http server will start on port *8083*.
+
+#### Build status (travis-ci)
+
+devel [![Build Status](https://travis-ci.org/sparkoo/boxitory.svg?branch=devel)](https://travis-ci.org/sparkoo/boxitory)
+
+master: [![Build Status](https://travis-ci.org/sparkoo/boxitory.svg?branch=master)](https://travis-ci.org/sparkoo/boxitory)
