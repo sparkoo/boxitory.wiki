@@ -1,1 +1,6 @@
-[How it workd](https://github.com/sparkoo/boxitory/wiki/How-it-works)
+* [Home](https://github.com/sparkoo/boxitory/wiki)
+* [Configuration](https://github.com/sparkoo/boxitory/wiki/Configuration)
+  * [Property file](https://github.com/sparkoo/boxitory/wiki/Configuration#how-to-set-properties)
+  * [Configuration Options](https://github.com/sparkoo/boxitory/wiki/Configuration#configuration-options)
+  * [Advanced Options](https://github.com/sparkoo/boxitory/wiki/Configuration#advanced-options)
+* [How it works](https://github.com/sparkoo/boxitory/wiki/How-it-works)
