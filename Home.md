@@ -24,4 +24,4 @@ Versioning respects [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.ht
 
 #### Branching workflow
 
-Branching workflow respects [Long-Running Branches Workflow](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows), with stable `master` branch. All new features/bugfixes should be developed into specific feature branches or fork and merged into `devel` branche via *Pull Request*. In release process, `devel` branch is merged into `master` , properly tagged, and release is built from tagged commit in `master`.
+Branching workflow respects [Long-Running Branches Workflow](https://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows), with stable `master` branch. All new features/bugfixes should be developed into specific _feature branches_ or _fork_ and merged into `devel` branche via *Pull Request*. In release process, `devel` branch is merged into `master` , properly tagged, and release is built from tagged commit in `master`.
