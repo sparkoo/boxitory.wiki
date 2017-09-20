@@ -20,7 +20,7 @@ master: [![Build Status](https://travis-ci.org/sparkoo/boxitory.svg?branch=maste
 
 #### Versioning
 
-Versioning respects [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html). Latest version is always [here](https://github.com/sparkoo/boxitory/releases).
+Versioning respects [Semantic Versioning 2.0.0](http://semver.org/spec/v2.0.0.html). Latest version of boxitory is always [here](https://github.com/sparkoo/boxitory/releases).
 
 #### Branching workflow
 
