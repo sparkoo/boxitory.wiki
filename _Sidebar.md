@@ -1,0 +1,1 @@
+[How it workd](https://github.com/sparkoo/boxitory/wiki/How-it-works)
