@@ -2,7 +2,7 @@ Welcome to the boxitory wiki!
 
 # Boxitory
 
-is repository for Vagrant's Virtual Machine boxes, which can manage box versions and provides *Vagrant* compatible http interface.
+is repository for Vagrant's Virtual Machine boxes, which can manage box versions and provides Vagrant compatible http interface. Boxes are stored on local filesystem.
 
 ## Build & run
 
