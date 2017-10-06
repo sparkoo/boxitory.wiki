@@ -19,7 +19,7 @@ test_repository/
 
 ### Http interface
 
-Server starts on port *8083(default)* and boxes can be requested on `http://{hostname}:{port}/{box_name}` for example:
+Server starts on port *8083(default)* and boxes can be requested on `/{box_name}` for example:
 ```
 $ curl http://localhost:8083/f26
 {
@@ -49,7 +49,7 @@ $ curl http://localhost:8083/f26
 ```
 
 #### Latest version ####
-Latest version number for given box can be requested on URL `http://{hostname}:{port}/{box_name}/latestVersion`. This returns just number of latest version:
+Latest version number for given box can be requested on `/{box_name}/latestVersion`. This returns just number of latest version:
 ```
 $ curl http://localhost:8083/f25/latestVersion
 3
