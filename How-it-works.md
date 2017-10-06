@@ -11,15 +11,15 @@ test_repository/
 ├── f25
 │   ├── f25_1_virtualbox.box
 │   └── f25_2_virtualbox.box
+│   └── f25_3_virtualbox.box
 ├── f26
 │   ├── f26_1_virtualbox.box
 │   ├── f26_2_virtualbox.box
-│   └── f26_3_virtualbox.box
 ```
 
 ### Http interface
 
-Server starts at port *8083* and boxes can be requested on `http://hostname:port/box_name` for example:
+Server starts on port *8083(default)* and boxes can be requested on `http://{hostname}:{port}/{box_name}` for example:
 ```
 $ curl http://localhost:8083/f26
 {
@@ -46,6 +46,13 @@ $ curl http://localhost:8083/f26
     }
   ]
 }
+```
+
+#### Latest version ####
+Latest version number for given box can be requested on URL `http://{hostname}:{port}/{box_name}/latestVersion`. This returns just number of latest version:
+```
+$ curl http://localhost:8083/f25/latestVersion
+3
 ```
 
 ### Box version descriptions
