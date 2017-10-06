@@ -48,14 +48,14 @@ $ curl http://localhost:8083/f26
 }
 ```
 
-#### Latest version ####
+#### Latest version (since v1.3.x)
 Latest version number for given box can be requested on `/{box_name}/latestVersion`. This returns just number of latest version:
 ```
 $ curl http://localhost:8083/f25/latestVersion
 3
 ```
 
-### Box version descriptions
+### Box version descriptions (since v1.3.x)
 
 Each box version can have it's own description, which is then returned on HTTP API. Descriptions are stored in file `descriptions.csv`, which has to be placed beside `.box` files.
 
