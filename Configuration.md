@@ -34,5 +34,5 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository target/b
    * default value: `true`
 ### Advanced Options
  * `box.checksum_buffer_size`
-  * Box file is loaded to this buffer to calculate box checksums
-  * default value: `1024`
+   * Box file is loaded to this buffer to calculate box checksums
+   * default value: `1024`
