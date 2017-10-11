@@ -27,6 +27,11 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository target/b
    * default value: `disabled`
    * when default or `disabled` boxes output json not contains properties `checksumType` and `checksum`
    * when `md5|sha1|sha256` boxes output json contains properties `checksumType` and `checksum` with coresponding values
+ * `box.checksum_persist` (since v1.3.0)
+   * boolean value: `true|false`
+   * when default or `true`, calculated checksums are persisted and taken in following requests. This is huge performance boost, but first request will be slow.
+   * when `false`, checksums are always calculated on demand for all available boxes
+   * default value: `true`
 ### Advanced Options
  * `box.checksum_buffer_size`
   * Box file is loaded to this buffer to calculate box checksums
