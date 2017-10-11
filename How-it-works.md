@@ -1,4 +1,4 @@
-*Boxitory* currently implements just filesystem box provider. That requires strict folder structure.
+*Boxitory* currently implements just filesystem box provider that reads all data from filesystem and thus requires strict folder structure.
 
 ### Box files on filesystem
 
