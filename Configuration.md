@@ -39,5 +39,5 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository boxitory
  * `box.checksum_ensure`
    * non negative integer value
    * number of box versions which always has calculated checksum. Versions are counted from the highest to lowest.
-   * when set to 1 then always the newest version has calculated checksum. Other only when checksum is precalculated and stored.
+   * when set to 1 then always the newest version has calculated checksum. Others only when checksum is precalculated and stored.
    * default value: `1`
