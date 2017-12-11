@@ -32,6 +32,11 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository boxitory
    * when default or `true`, calculated checksums are persisted and taken in following requests. This is huge performance boost, but first request will be slow.
    * when `false`, checksums are always calculated on demand for all available boxes
    * default value: `true`
+ * `box.version_as_timestamp` (since v1.4.0)
+   * boolean value: `true|false`
+   * when `true`, timestamp in box version name is transfered into readable ISO 8601 date time format and prepended to box description. Delimiter is `-`.
+   * Example of printed output in `description` field: "2017-11-02T13:08:26Z-Box description".
+   * default value: `false`
 ### Advanced Options
  * `box.checksum_buffer_size`
    * Box file is loaded to this buffer to calculate box checksums
@@ -39,5 +44,5 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository boxitory
  * `box.checksum_ensure`
    * non negative integer value
    * number of box versions which always has calculated checksum. Versions are counted from the highest to lowest.
-   * when set to 1 then always the newest version has calculated checksum. Others only when checksum is precalculated and stored.
+   * when set to 1 then always the newest version has calculated checksum. Others only when checksum is precalculated an stored.
    * default value: `1`
