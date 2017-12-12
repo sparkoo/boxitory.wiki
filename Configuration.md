@@ -35,7 +35,7 @@ or as command line arguments `java -jar -Dbox.home=/tmp/test_repository boxitory
  * `box.version_as_timestamp` (since v1.4.0)
    * boolean value: `true|false`
    * when `true`, timestamp in box version name is transfered into readable ISO 8601 date time format and prepended to box description. Delimiter is ` - `.
-   * Example of printed output in `description` field: "2017-11-02T13:08:26Z - Box description".
+   * Example of printed output in `description` field: `2017-11-02T13:08:26Z - Box description`.
    * default value: `false`
 ### Advanced Options
  * `box.checksum_buffer_size`
